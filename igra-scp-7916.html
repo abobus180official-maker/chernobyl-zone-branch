@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Игра SCP-7916 «Тихий Дом» — Филиал SCP фонда в ЧЗО</title>
+  <meta name="description" content="Страница игры «SCP-7916: Тихий Дом» — демо-фрагмент симулятора аномального дома из архива Филиала SCP фонда в ЧЗО.">
+  <link rel="icon" type="image/png" href="sources/Main-Logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="sources/Main-Logo.png" alt="Логотип Фонда SCP">
+        <span class="brand-text">
+          <span class="brand-title">Филиал SCP фонда в ЧЗО</span>
+          <span class="brand-sub">Chernobyl Zone Branch</span>
+        </span>
+      </a>
+      <div class="header-tools">
+        <span class="header-motto">Secure. Contain. Protect.</span>
+        <form class="search-form" action="poisk.html" method="get" role="search">
+          <label class="visually-hidden" for="search-input">Поиск по архиву</label>
+          <input id="search-input" name="q" type="search" placeholder="Поиск по архиву...">
+          <button type="submit">Найти</button>
+        </form>
+      </div>
+    </div>
+    <nav class="top-nav" aria-label="Основная навигация">
+      <div class="nav-inner">
+        <a href="index.html">Главная</a>
+        <a href="scp-7916.html">SCP-7916</a>
+        <a href="hab-rasskazov.html">Хаб рассказов</a>
+        <a href="hab-kanonov.html">Хаб канонов</a>
+        <a href="sluchaynaya-stranica.html">Случайная страница</a>
+        <a href="o-filiale.html">О филиале</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" aria-label="Боковое меню">
+      <div class="side-box">
+        <h2 class="side-title">Навигация</h2>
+        <ul>
+          <li><a href="index.html">Главная страница</a></li>
+          <li><a href="scp-7916.html">SCP-7916-RU «Тихий Дом»</a></li>
+          <li><a href="spisok-obektov-scp.html">Список объектов SCP</a></li>
+          <li><a href="hab-rasskazov.html">Хаб рассказов</a></li>
+          <li><a href="hab-kanonov.html">Хаб канонов</a></li>
+          <li><a href="sluchaynyi-obekt.html">Случайный объект</a></li>
+        </ul>
+      </div>
+      <div class="side-box">
+        <h2 class="side-title">Филиал в ЧЗО</h2>
+        <ul>
+          <li><a href="o-filiale.html">О филиале</a></li>
+          <li><a href="personal-i-dopusk.html">Персонал и допуск</a></li>
+          <li><a href="karta-zony-otchuzhdeniya.html">Карта зоны отчуждения</a></li>
+          <li><a href="scp-7916.html#doc-d">Экспедиция 14.01.2027</a></li>
+          <li><a href="novosti-filiala.html">Новости филиала</a></li>
+        </ul>
+      </div>
+      <div class="side-box">
+        <h2 class="side-title">Инструменты</h2>
+        <ul>
+          <li><a href="simulyator-scp-7916.html">Симулятор SCP-7916</a></li>
+          <li><a href="arhiv-dokumentov.html">Архив документов</a></li>
+          <li><a href="pravila-oformleniya.html">Правила оформления</a></li>
+          <li><a href="spravka.html">Справка</a></li>
+          <li><a href="svezhie-pravki.html">Свежие правки</a></li>
+        </ul>
+      </div>
+      <div class="side-box">
+        <h2 class="side-title">Статус филиала</h2>
+        <p class="status-line"><span class="status-dot"></span>Зона под наблюдением</p>
+        <p class="side-note">Уровень угрозы сети SCP-7916: <strong>Danger</strong></p>
+      </div>
+    </aside>
+
+    <main class="content">
+
+      <p class="breadcrumb"><a href="index.html">Главная</a> / <a href="simulyator-scp-7916.html">Симулятор SCP-7916</a> / Страница игры</p>
+
+      <h1>Игра SCP-7916 «Тихий Дом»</h1>
+      <p class="lead">Браузерная версия симулятора аномального дома. Вы — стажёр-исследователь филиала, которому поручено провести первый час у SCP-7916-RU-1 и вернуться с записями.</p>
+
+      <div class="warning-box">
+        <span class="warn-title">Демо-сборка 0.1 · Учебный сценарий</span>
+        Игра воспроизводит только укороченный фрагмент пребывания у объекта. Все совпадения с реальными экспедициями филиала случайны, а последствия решений в демо-версии не влияют на действительные документы SCP-7916-RU.
+      </div>
+
+      <div class="launch-card">
+        <div>
+          <p class="launch-title">Готовы начать смену?</p>
+          <p class="muted">Ниже — текстовый демо-фрагмент «Первый час в Тихом Доме». Выбирайте действия и следите за тем, что успеет заметить ваш персонаж.</p>
+        </div>
+        <a class="button" href="#demo">Запустить игру</a>
+      </div>
+
+      <h2 id="params">Параметры сборки</h2>
+      <div class="table-wrap">
+        <table class="object-table">
+          <thead>
+            <tr>
+              <th scope="col">Параметр</th>
+              <th scope="col">Значение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Жанр</td>
+              <td>Психологический хоррор, текстовое выживание</td>
+            </tr>
+            <tr>
+              <td>Режим</td>
+              <td>Одиночный; кооператив до [ДАННЫЕ УДАЛЕНЫ] человек — в полной версии</td>
+            </tr>
+            <tr>
+              <td>Время внутри игры</td>
+              <td>26 апреля 1986 года; сутки около 25 часов</td>
+            </tr>
+            <tr>
+              <td>Управление</td>
+              <td>Мышь или клавиатура: раскрывайте выбранные действия под описанием сцены</td>
+            </tr>
+            <tr>
+              <td>Статус</td>
+              <td>Демо-сборка 0.1 · текстовый фрагмент</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="demo">Демо-фрагмент: первый час в Тихом Доме</h2>
+      <p>Вы стоите у задней двери SCP-7916-RU-1. День ещё не закончился, но стёкла окон непрозрачны, а из-за двери слышен едва различимый шорох. В кармане — фонарь, блокнот и зеркальная камера.</p>
+
+      <div class="quest">
+        <p><strong>Что вы сделаете?</strong> Нажмите на выбранное действие, чтобы увидеть последствия.</p>
+
+        <details class="quest-choice">
+          <summary>Войти в дом через заднюю дверь</summary>
+          <div class="quest-outcome">
+            <p>Дверь поддаётся. Внутри пахнет пылью и старой проводкой. Механические часы на стене идут назад. На втором этаже скрипит половица, хотя вы ещё не поднялись по лестнице.</p>
+            <details class="quest-choice">
+              <summary>Подняться на второй этаж</summary>
+              <div class="quest-outcome">
+                <p>В дальней комнате у окна стоит детская кроватка. На секунду за стеклом появляется тёмный силуэт. Вы делаете кадр зеркальной камерой — на снимке фигура видна слишком отчётливо. Где-то за стеной раздаются шаги, повторяющие ваши.</p>
+                <p><strong>Финал: «Он не один».</strong></p>
+                <p><a href="#demo">Пройти демо ещё раз</a></p>
+              </div>
+            </details>
+            <details class="quest-choice">
+              <summary>Остаться на первом этаже и осмотреть кухню</summary>
+              <div class="quest-outcome">
+                <p>На кухне — посуда, будто хозяева вышли минуту назад. Вы включаете фонарь, и свет в комнате гаснет. Из-за шкафа кто-то тихо повторяет ваш последний шаг. Ещё один. И ещё.</p>
+                <p><strong>Финал: «Слушатель».</strong></p>
+                <p><a href="#demo">Пройти демо ещё раз</a></p>
+              </div>
+            </details>
+            <details class="quest-choice">
+              <summary>Выйти через заднюю дверь, пока не поздно</summary>
+              <div class="quest-outcome">
+                <p>Вы возвращаетесь на крыльцо. Дверь за спиной закрывается сама. Часы на руке снова идут вперёд, но чувство времени уже сбито. В блокноте не хватает одной страницы.</p>
+                <p><strong>Финал: «Экспедиция вернулась».</strong></p>
+                <p><a href="#demo">Пройти демо ещё раз</a></p>
+              </div>
+            </details>
+          </div>
+        </details>
+
+        <details class="quest-choice">
+          <summary>Обойти дом и заглянуть в окна снаружи</summary>
+          <div class="quest-outcome">
+            <p>Стёкла непрозрачны и отражают только ваше лицо. В одном окне на мгновение появляется силуэт, который не совпадает с вашим. Вы поднимаете камеру, но кадр выходит чёрным: зеркальный механизм почему-то не сработал.</p>
+            <p><strong>Финал: «Наблюдатель».</strong></p>
+            <p><a href="#demo">Пройти демо ещё раз</a></p>
+          </div>
+        </details>
+
+        <details class="quest-choice">
+          <summary>Вызвать штаб по рации</summary>
+          <div class="quest-outcome">
+            <p>Рация молчит — привычная связь у периметра не работает. В динамике на секунду прорывается чей-то шёпот, затем слышится ваш собственный голос, произносящий: «Я уже внутри». Вы точно ещё стоите на крыльце.</p>
+            <p><strong>Финал: «Тишина в эфире».</strong></p>
+            <p><a href="#demo">Пройти демо ещё раз</a></p>
+          </div>
+        </details>
+      </div>
+
+      <p>Это демонстрационный фрагмент. Полная версия игры и дополнительные материалы появятся в архиве филиала позже.</p>
+
+      <p><a href="simulyator-scp-7916.html">← Вернуться на страницу симулятора</a> · <a href="scp-7916.html">Статья SCP-7916-RU</a></p>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Филиал SCP фонда в ЧЗО</strong> · Chernobyl Zone Branch</p>
+      <p>Материалы архива предназначены для служебного использования. <span class="footer-motto">Secure. Contain. Protect.</span></p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1167,3 +1167,137 @@ figure {
     font-size: 21px;
   }
 }
+
+/* ---------- Страницы-заглушки (редирект на 404) ---------- */
+
+.stub-redirect {
+  width: min(620px, calc(100% - 24px));
+  margin: 10vh auto;
+  padding: 28px 30px 30px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+  text-align: center;
+}
+
+.stub-logo {
+  display: block;
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 14px;
+  object-fit: contain;
+}
+
+.stub-redirect h1 {
+  margin: 0 0 10px;
+  font-size: 25px;
+  line-height: 1.25;
+  color: #161616;
+}
+
+.stub-redirect p {
+  margin: 0 0 12px;
+}
+
+/* ---------- Симулятор и страница игры ---------- */
+
+.launch-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  margin: 20px 0 8px;
+  padding: 18px 20px;
+  border: 1px solid #c9c2b6;
+  border-left: 6px solid var(--accent);
+  background: var(--panel);
+}
+
+.launch-card p {
+  margin: 0 0 4px;
+}
+
+.launch-title {
+  margin: 0 0 4px;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #161616;
+}
+
+.launch-card .button {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
+.quest {
+  margin: 14px 0 6px;
+  padding: 16px 18px;
+  border: 1px solid #cfc8bc;
+  background: #fbfaf7;
+}
+
+.quest > p {
+  margin: 0 0 10px;
+}
+
+.quest-choice {
+  margin: 8px 0 0;
+  padding: 0 0 0 14px;
+  border-left: 3px solid var(--accent);
+}
+
+.quest-choice summary {
+  padding: 4px 0;
+  color: var(--accent);
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.quest-outcome {
+  margin: 8px 0 10px;
+  padding: 10px 12px;
+  border: 1px solid #e0d9cd;
+  background: #fff;
+  font-size: 14.5px;
+}
+
+.quest-outcome p {
+  margin: 0 0 8px;
+}
+
+.quest-choice .quest-choice {
+  margin: 10px 0 4px;
+}
+
+.side-box a[aria-current="page"] {
+  border-left-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .stub-redirect {
+    margin: 24px auto;
+    padding: 22px 18px 24px;
+  }
+
+  .stub-redirect h1 {
+    font-size: 21px;
+  }
+
+  .launch-card {
+    padding: 16px;
+  }
+
+  .launch-card .button {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .quest {
+    padding: 14px 12px;
+  }
+}

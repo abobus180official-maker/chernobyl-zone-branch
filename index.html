@@ -1,4 +1,16 @@
 <!DOCTYPE html>
+<!--
+  ============================================================================
+  ВНИМАНИЕ! СЛУЖЕБНАЯ ПАМЯТКА ФИЛИАЛА SCP ФОНДА В ЧЗО
+  ----------------------------------------------------------------------------
+  Держитесь подальше от исходного кода этой страницы!
+  Не изучайте его, не разбирайте HTML и CSS и не пытайтесь отыскать скрытые
+  разделы. Несанкционированный разбор кода может привести к открытию
+  служебной панели администратора: adminpanel.html
+  Если вы читаете это предупреждение — немедленно закройте исходный код
+  и вернитесь к сайту.
+  ============================================================================
+-->
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
@@ -21,7 +33,7 @@
       </a>
       <div class="header-tools">
         <span class="header-motto">Secure. Contain. Protect.</span>
-        <form class="search-form" action="404.html" method="get" role="search">
+        <form class="search-form" action="poisk.html" method="get" role="search">
           <label class="visually-hidden" for="search-input">Поиск по архиву</label>
           <input id="search-input" name="q" type="search" placeholder="Поиск по архиву...">
           <button type="submit">Найти</button>
@@ -32,10 +44,10 @@
       <div class="nav-inner">
         <a href="index.html" class="active" aria-current="page">Главная</a>
         <a href="scp-7916.html">SCP-7916</a>
-        <a href="404.html">Хаб рассказов</a>
-        <a href="404.html">Хаб канонов</a>
-        <a href="404.html">Случайная страница</a>
-        <a href="404.html">О филиале</a>
+        <a href="hab-rasskazov.html">Хаб рассказов</a>
+        <a href="hab-kanonov.html">Хаб канонов</a>
+        <a href="sluchaynaya-stranica.html">Случайная страница</a>
+        <a href="o-filiale.html">О филиале</a>
       </div>
     </nav>
   </header>
@@ -48,29 +60,30 @@
         <ul>
           <li><a href="index.html">Главная страница</a></li>
           <li><a href="scp-7916.html">SCP-7916-RU «Тихий Дом»</a></li>
-          <li><a href="404.html">Список объектов SCP</a></li>
-          <li><a href="404.html">Хаб рассказов</a></li>
-          <li><a href="404.html">Хаб канонов</a></li>
-          <li><a href="404.html">Случайный объект</a></li>
+          <li><a href="spisok-obektov-scp.html">Список объектов SCP</a></li>
+          <li><a href="hab-rasskazov.html">Хаб рассказов</a></li>
+          <li><a href="hab-kanonov.html">Хаб канонов</a></li>
+          <li><a href="sluchaynyi-obekt.html">Случайный объект</a></li>
         </ul>
       </div>
       <div class="side-box">
         <h2 class="side-title">Филиал в ЧЗО</h2>
         <ul>
-          <li><a href="404.html">О филиале</a></li>
-          <li><a href="404.html">Персонал и допуск</a></li>
-          <li><a href="404.html">Карта зоны отчуждения</a></li>
+          <li><a href="o-filiale.html">О филиале</a></li>
+          <li><a href="personal-i-dopusk.html">Персонал и допуск</a></li>
+          <li><a href="karta-zony-otchuzhdeniya.html">Карта зоны отчуждения</a></li>
           <li><a href="scp-7916.html#doc-d">Экспедиция 14.01.2027</a></li>
-          <li><a href="404.html">Новости филиала</a></li>
+          <li><a href="novosti-filiala.html">Новости филиала</a></li>
         </ul>
       </div>
       <div class="side-box">
         <h2 class="side-title">Инструменты</h2>
         <ul>
-          <li><a href="404.html">Архив документов</a></li>
-          <li><a href="404.html">Правила оформления</a></li>
-          <li><a href="404.html">Справка</a></li>
-          <li><a href="404.html">Свежие правки</a></li>
+          <li><a href="simulyator-scp-7916.html">Симулятор SCP-7916</a></li>
+          <li><a href="arhiv-dokumentov.html">Архив документов</a></li>
+          <li><a href="pravila-oformleniya.html">Правила оформления</a></li>
+          <li><a href="spravka.html">Справка</a></li>
+          <li><a href="svezhie-pravki.html">Свежие правки</a></li>
         </ul>
       </div>
       <div class="side-box">
@@ -94,7 +107,7 @@
       </div>
 
       <figure class="home-banner" id="latest-news">
-        <a href="404.html" aria-label="Последние новости — открыть страницу">
+        <a href="poslednie-novosti.html" aria-label="Последние новости — открыть страницу">
           <img src="sources/class-d-replacement.png" alt="Баннер последних новостей: «Замена классу D»">
         </a>
         <figcaption>Последние новости</figcaption>
@@ -147,7 +160,7 @@
               <td>Под наблюдением; обсуждается переклассификация</td>
             </tr>
             <tr>
-              <td class="code"><a href="404.html">SCP-7916-BY</a></td>
+              <td class="code"><a href="scp-7916-by.html">SCP-7916-BY</a></td>
               <td>—</td>
               <td>Esoteric</td>
               <td>Совместная группа RU–BY; указывает на «Чернобыль-2»</td>
@@ -203,11 +216,12 @@
       </ul>
 
       <h2 id="hubs">Разделы архива</h2>
-      <p>Часть разделов архивной версии сайта пока не оцифрована. При переходе по ссылкам на такие разделы открывается служебная страница об отсутствии материала в архиве.</p>
+      <p>Часть разделов архивной версии сайта пока не оцифрована. При переходе по ссылкам на такие разделы выполняется перенаправление на служебную страницу об отсутствии материала в архиве.</p>
       <ul>
-        <li><a href="404.html">Хаб рассказов</a> — литературные работы, связанные с филиалом.</li>
-        <li><a href="404.html">Хаб канонов</a> — общие сюжетные линии Чернобыльской зоны отчуждения.</li>
-        <li><a href="404.html">Список объектов SCP</a> — полный перечень объектов филиала.</li>
+        <li><a href="hab-rasskazov.html">Хаб рассказов</a> — литературные работы, связанные с филиалом.</li>
+        <li><a href="hab-kanonov.html">Хаб канонов</a> — общие сюжетные линии Чернобыльской зоны отчуждения.</li>
+        <li><a href="spisok-obektov-scp.html">Список объектов SCP</a> — полный перечень объектов филиала.</li>
+        <li><a href="simulyator-scp-7916.html">Симулятор SCP-7916</a> — интерактивная реконструкция «Тихого Дома».</li>
         <li><a href="scp-7916.html">SCP-7916-RU «Тихий Дом»</a> — основная статья объекта, документы и фотоматериалы.</li>
       </ul>
 
